@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const to = params.get("to");
+    const body = params.get("body");
+
+    if (to) {
+      window.location.href = `sms:${to}?body=${body}`;
+    }
+  </script>
+</head>
+<body style="font-family:sans-serif;text-align:center;margin-top:50px;">
+  <p>Opening Messages...</p>
+</body>
+</html>
